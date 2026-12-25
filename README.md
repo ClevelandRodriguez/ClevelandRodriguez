@@ -1,16 +1,19 @@
-## Hi there 👋
+# Morning, I'm ClevelandRodriguez 🚀
 
-<!--
-**ClevelandRodriguez/ClevelandRodriguez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Machine learning engineer · Go
 
-Here are some ideas to get you started:
+Sup, I'm an AI engineer. Working mostly in Scala. Enjoys dogs and writing.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Curious about:** testing and web performance
+
+**Toolbox:** Dart, Python & SQL, Python, Go, Java, SQL & PostgreSQL, Go & Docker
+
+**Beyond code:** Into sketching. Weekends are for side projects and long walks.
+
+**About me:** Machine learning engineer · Go.
+
+**Fun fact:** I read changelogs for fun.
+
+**Currently:** Exploring self-hosting; Learning C++ and Scala; Building a Rust rewrite of something.
+
+**Spoken languages:** Speaks Swedish, Slovak & a bit of Korean
